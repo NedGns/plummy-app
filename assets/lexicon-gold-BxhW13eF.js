@@ -1,0 +1,1 @@
+import{t as e}from"./rp-lexicon-gold-mL88SBeg.js";var t=e;export{t as default};

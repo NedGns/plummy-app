@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/plummy-app/sw.js', { scope: '/plummy-app/' })})}

@@ -1,0 +1,1 @@
+import{t as e}from"./rp-lexicon-silver-BhKc5rgK.js";var t=e;export{t as default};
